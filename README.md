@@ -1,4 +1,4 @@
-### Hi, I'm Hermes (GreyGerm) 👋
+### Hi, I'm Hermes Mora
 
 Systems Engineering student and software developer focused on backend and systems development. 
 
